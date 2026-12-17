@@ -1,0 +1,53 @@
+{
+  "categories": {
+    "Bagage": ["sac", "valise", "sac à dos", "bagage", "besace", "tote", "bag", "backpack", "suitcase", "luggage"],
+    "Électronique": ["téléphone", "smartphone", "portable", "ordinateur", "pc", "laptop", "tablette", "ipad", "iphone", "chargeur", "écouteurs", "casque", "airpods", "phone", "computer", "charger", "headphones"],
+    "Documents": ["passeport", "carte d'identité", "permis", "carte bancaire", "billet", "dossier", "visa", "passport", "id card", "license", "ticket", "documents"],
+    "Vêtements": ["veste", "manteau", "blouson", "écharpe", "bonnet", "gants", "pull", "chapeau", "jacket", "coat", "scarf", "hat", "gloves", "sweater"],
+    "Accessoires": ["portefeuille", "porte-monnaie", "clé", "clés", "lunettes", "montre", "bijou", "bague", "collier", "parapluie", "wallet", "purse", "keys", "key", "glasses", "sunglasses", "watch", "jewelry", "ring", "umbrella"],
+    "Autre": ["doudou", "peluche", "jouet", "livre", "toy", "book"]
+  },
+  "colors": {
+    "noir": ["noir", "noire", "noirs", "noires", "sombre", "black"],
+    "blanc": ["blanc", "blanche", "blancs", "blanches", "white"],
+    "rouge": ["rouge", "rouges", "bordeaux", "red"],
+    "bleu": ["bleu", "bleue", "bleus", "bleues", "marine", "ciel", "blue"],
+    "vert": ["vert", "verte", "verts", "vertes", "olive", "green"],
+    "jaune": ["jaune", "jaunes", "yellow"],
+    "marron": ["marron", "brun", "brune", "chocolat", "brown"],
+    "gris": ["gris", "grise", "argenté", "silver", "grey", "gray"],
+    "rose": ["rose", "roses", "pink"],
+    "violet": ["violet", "violette", "purple"],
+    "orange": ["orange", "orange"],
+    "doré": ["doré", "dorée", "or", "gold"]
+  },
+  "brands": {
+    "Apple": ["apple", "iphone", "ipad", "macbook", "airpods"],
+    "Samsung": ["samsung", "galaxy"],
+    "Sony": ["sony", "playstation"],
+    "Dell": ["dell"],
+    "HP": ["hp", "hewlett packard"],
+    "Lenovo": ["lenovo", "thinkpad"],
+    "Nike": ["nike"],
+    "Adidas": ["adidas"],
+    "Samsonite": ["samsonite"],
+    "Rimowa": ["rimowa"],
+    "Louis Vuitton": ["louis vuitton", "lv"],
+    "Zara": ["zara"],
+    "Ray-Ban": ["ray-ban", "rayban"]
+  },
+  "airports": {
+    "TUN": ["tunis", "carthage", "tunisie"],
+    "CDG": ["cdg", "roissy", "charles de gaulle", "paris cdg"],
+    "ORY": ["orly", "paris orly"],
+    "NCE": ["nice", "côte d'azur"],
+    "LYS": ["lyon", "saint-exupéry"],
+    "DXB": ["dubai", "dubaï"],
+    "IST": ["istanbul"],
+    "FRA": ["francfort", "frankfurt"]
+  },
+  "types": {
+    "lost": ["perdu", "perdue", "perdus", "oublié", "oubliée", "égarré", "égarrée", "lost", "misplaced", "forgotten"],
+    "found": ["trouvé", "trouvée", "trouvés", "ramassé", "ramassée", "récupéré", "found", "picked up"]
+  }
+}

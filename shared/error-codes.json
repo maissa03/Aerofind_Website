@@ -1,0 +1,129 @@
+{
+  "AUTH": {
+    "AUTH_INVALID_CREDENTIALS": { "status": 401, "description": "Identifiants invalides" },
+    "AUTH_TOKEN_EXPIRED": { "status": 401, "description": "Token JWT expiré" },
+    "AUTH_TOKEN_INVALID": { "status": 401, "description": "Token JWT invalide ou malformé" },
+    "AUTH_REQUIRED": { "status": 401, "description": "Authentification requise" },
+    "AUTH_EMAIL_NOT_VERIFIED": { "status": 403, "description": "Adresse email non vérifiée" },
+    "AUTH_ACCOUNT_SUSPENDED": { "status": 403, "description": "Compte utilisateur suspendu" },
+    "AUTH_REFRESH_TOKEN_INVALID": { "status": 401, "description": "Refresh token invalide ou révoqué" },
+    "FORBIDDEN": { "status": 403, "description": "Action non autorisée pour ce rôle" }
+  },
+  "MFA": {
+    "MFA_INVALID_CODE": { "status": 400, "description": "Code MFA invalide" },
+    "MFA_EXPIRED": { "status": 400, "description": "Challenge MFA expiré" },
+    "MFA_MAX_ATTEMPTS": { "status": 429, "description": "Nombre maximum de tentatives MFA dépassé" },
+    "MFA_CHALLENGE_NOT_FOUND": { "status": 404, "description": "Challenge MFA introuvable" }
+  },
+  "VERIFICATION": {
+    "VERIFICATION_CODE_INVALID": { "status": 400, "description": "Code de vérification invalide" },
+    "VERIFICATION_CODE_EXPIRED": { "status": 400, "description": "Code de vérification expiré" },
+    "VERIFICATION_COOLDOWN": { "status": 429, "description": "Veuillez patienter avant de redemander un code" },
+    "VERIFICATION_NOT_FOUND": { "status": 404, "description": "Demande de vérification introuvable" },
+    "VERIFICATION_EXPIRED": { "status": 400, "description": "Demande de vérification de propriété expirée" },
+    "VERIFICATION_ALREADY_ANSWERED": { "status": 409, "description": "Réponse déjà soumise pour cette vérification" }
+  },
+  "USER": {
+    "USER_NOT_FOUND": { "status": 404, "description": "Utilisateur introuvable" },
+    "USER_EMAIL_ALREADY_EXISTS": { "status": 409, "description": "Cette adresse email est déjà utilisée" },
+    "USER_SELF_ACTION_FORBIDDEN": { "status": 403, "description": "Action sur soi-même non autorisée" },
+    "ADMIN_PROTECTED": { "status": 403, "description": "Action interdite sur un compte administrateur" },
+    "USER_ALREADY_SUSPENDED": { "status": 409, "description": "Le compte utilisateur est déjà suspendu" },
+    "USER_ALREADY_ACTIVE": { "status": 409, "description": "Le compte utilisateur est déjà actif" },
+    "USER_HAS_ACTIVE_RELATIONS": { "status": 409, "description": "Impossible de supprimer l'utilisateur : des relations actives y sont rattachées" }
+  },
+  "DECLARATION": {
+    "DECLARATION_NOT_FOUND": { "status": 404, "description": "Déclaration introuvable" },
+    "DECLARATION_INVALID_TRANSITION": { "status": 422, "description": "Transition de statut interdite pour cette déclaration" },
+    "DECLARATION_NOT_MODIFIABLE": { "status": 422, "description": "Cette déclaration ne peut plus être modifiée" }
+  },
+  "OBJECT": {
+    "OBJECT_NOT_FOUND": { "status": 404, "description": "Objet trouvé introuvable" },
+    "OBJECT_NOT_AVAILABLE": { "status": 409, "description": "Objet non disponible pour cette opération" },
+    "OBJECT_HAS_ACTIVE_RELATIONS": { "status": 409, "description": "Impossible de supprimer l'objet : des relations actives y sont rattachées" }
+  },
+  "MATCH": {
+    "MATCH_NOT_FOUND": { "status": 404, "description": "Correspondance introuvable" },
+    "MATCH_ALREADY_ACCEPTED": { "status": 409, "description": "Correspondance déjà acceptée" },
+    "MATCH_ALREADY_REJECTED": { "status": 409, "description": "Correspondance déjà rejetée" }
+  },
+  "CLAIM": {
+    "CLAIM_NOT_FOUND": { "status": 404, "description": "Réclamation introuvable" }
+  },
+  "CASE": {
+    "CASE_NOT_FOUND": { "status": 404, "description": "Dossier de restitution introuvable" },
+    "CASE_INVALID_TRANSITION": { "status": 422, "description": "Transition de statut de dossier interdite" }
+  },
+  "STORAGE": {
+    "STORAGE_LOCATION_NOT_FOUND": { "status": 404, "description": "Emplacement de stockage introuvable" },
+    "STORAGE_LOCATION_NOT_EMPTY": { "status": 409, "description": "L'emplacement contient encore des objets" },
+    "STORAGE_CAPACITY_CONFLICT": { "status": 409, "description": "Capacité maximale atteinte pour cet emplacement" }
+  },
+  "DELIVERY": {
+    "DELIVERY_NOT_FOUND": { "status": 404, "description": "Demande de livraison introuvable" },
+    "DELIVERY_ALREADY_EXISTS": { "status": 409, "description": "Une livraison active existe déjà pour ce dossier" }
+  },
+  "BONUS": {
+    "BONUS_NOT_FOUND": { "status": 404, "description": "Bonus introuvable" },
+    "BONUS_ALREADY_GRANTED": { "status": 409, "description": "Bonus déjà accordé pour ce dossier" },
+    "BONUS_LIMIT_EXCEEDED": { "status": 422, "description": "Le montant du bonus dépasse le plafond autorisé" },
+    "BONUS_ALREADY_CANCELLED": { "status": 409, "description": "Ce bonus est déjà annulé" },
+    "BONUS_INVALID_RECIPIENT": { "status": 422, "description": "L'utilisateur spécifié n'est pas le déclarant de l'objet trouvé" }
+  },
+  "REPORT": {
+    "REPORT_NOT_FOUND": { "status": 404, "description": "Signalement introuvable" }
+  },
+  "NOTIFICATION": {
+    "NOTIFICATION_NOT_FOUND": { "status": 404, "description": "Notification introuvable" }
+  },
+  "CHAT": {
+    "CHAT_CONVERSATION_NOT_FOUND": { "status": 404, "description": "Conversation introuvable" },
+    "CHAT_CONVERSATION_CLOSED": { "status": 422, "description": "La session de chat est déjà clôturée" }
+  },
+  "PREDICTION": {
+    "PREDICTION_NOT_FOUND": { "status": 404, "description": "Prédiction de localisation introuvable" }
+  },
+  "SEARCH": {
+    "TRANSCRIPTION_NOT_CONFIGURED": { "status": 422, "description": "Service de transcription audio non configuré" },
+    "FILE_TYPE_NOT_ALLOWED": { "status": 400, "description": "Format de fichier non autorisé" },
+    "FILE_TOO_LARGE": { "status": 400, "description": "Taille de fichier supérieure à la limite autorisée" }
+  },
+  "AIRPORT": {
+    "AIRPORT_NOT_FOUND": { "status": 404, "description": "Aéroport introuvable" }
+  },
+  "ZONE": {
+    "ZONE_NOT_FOUND": { "status": 404, "description": "Zone introuvable" },
+    "ZONE_HAS_OPEN_DECLARATIONS": { "status": 409, "description": "La zone contient des déclarations actives et ne peut être désactivée" }
+  },
+  "VALIDATION": {
+    "VALIDATION_ERROR": { "status": 400, "description": "Erreur de validation des données" },
+    "INVALID_ID": { "status": 400, "description": "Identifiant ObjectId invalide" },
+    "FIELD_REQUIRED": { "status": 400, "description": "Champ obligatoire manquant" },
+    "FIELD_TOO_SHORT": { "status": 400, "description": "Valeur trop courte" },
+    "FIELD_TOO_LONG": { "status": 400, "description": "Valeur trop longue" },
+    "FIELD_INVALID_EMAIL": { "status": 400, "description": "Format d'adresse email invalide" },
+    "FIELD_INVALID_FORMAT": { "status": 400, "description": "Format de champ non conforme" },
+    "FIELD_OUT_OF_RANGE": { "status": 400, "description": "Valeur hors des limites autorisées" },
+    "FIELD_NOT_ALLOWED": { "status": 400, "description": "Champ non autorisé" },
+    "FIELD_INVALID": { "status": 400, "description": "Valeur de champ invalide" },
+
+    "FIELD_INVALID_NAME": { "status": 400, "description": "Le nom doit contenir uniquement des lettres (espaces autorisés entre les mots)" },
+    "FIELD_INVALID_PHONE": { "status": 400, "description": "Le téléphone doit contenir uniquement des chiffres, avec un + optionnel au début" },
+    "PASSWORD_NO_LOWERCASE": { "status": 400, "description": "Le mot de passe doit contenir au moins une lettre minuscule" },
+    "PASSWORD_NO_UPPERCASE": { "status": 400, "description": "Le mot de passe doit contenir au moins une lettre majuscule" },
+    "PASSWORD_NO_DIGIT": { "status": 400, "description": "Le mot de passe doit contenir au moins un chiffre" },
+    "PASSWORD_NO_SPECIAL": { "status": 400, "description": "Le mot de passe doit contenir au moins un caractère spécial" }
+  },
+  "DATABASE": {
+    "DUPLICATE_RESOURCE": { "status": 409, "description": "Conflit : ressource ou clé unique déjà existante" }
+  },
+  "SERVER": {
+    "INTERNAL_SERVER_ERROR": { "status": 500, "description": "Erreur interne du serveur" },
+    "SERVICE_UNAVAILABLE": { "status": 503, "description": "Service temporairement indisponible" }
+  },
+  "COMMON": {
+    "RESOURCE_NOT_FOUND": { "status": 404, "description": "Ressource introuvable" },
+    "ROUTE_NOT_FOUND": { "status": 404, "description": "Route API inexistante" },
+    "RATE_LIMIT_EXCEEDED": { "status": 429, "description": "Limite de requêtes atteinte" }
+  }
+}
